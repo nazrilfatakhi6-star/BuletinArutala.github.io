@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buletin Digital - Ruang Informasi, Gagasan, dan Kreativitas">
+    <title>Buletin Digital | Ruang Gagasan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <p class="edition">MEDIA DIGITAL MAHASISWA</p>
+            <h1>BULETIN<span>.</span></h1>
+            <p class="tagline">Ruang Informasi, Gagasan, dan Kreativitas</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">BULETIN.</a>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#beranda">Beranda</a>
+                <a href="#berita">Berita</a>
+                <a href="#opini">Opini</a>
+                <a href="#sastra">Sastra</a>
+                <a href="#tentang">Tentang</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" id="beranda">
+
+        <section class="hero">
+            <div class="hero-text">
+                <span class="category">EDISI TERBARU · 2026</span>
+                <h2>Mengeja Merdeka di Batas Rasa Aman</h2>
+                <p>
+                    Sebuah ruang untuk membaca realitas,
+                    menyuarakan gagasan, dan merayakan
+                    kebebasan berpikir melalui tulisan.
+                </p>
+                <a href="#berita" class="button">Jelajahi Artikel →</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1000"
+                     alt="Buku dan alat tulis">
+            </div>
+        </section>
+
+        <section class="section" id="berita">
+            <div class="section-heading">
+                <div>
+                    <span class="overline">BACAAN PILIHAN</span>
+                    <h2>Artikel Terbaru</h2>
+                </div>
+
+                <input type="text" id="searchInput"
+                       placeholder="Cari artikel...">
+            </div>
+
+            <div class="article-grid" id="articleGrid">
+
+                <article class="article-card" data-category="opini">
+                    <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=700"
+                         alt="Menulis">
+                    <div class="article-content">
+                        <span class="category">OPINI</span>
+                        <h3>Merdeka Berpikir di Tengah Arus Informasi</h3>
+                        <p>
+                            Membaca kembali makna kebebasan
+                            berpikir dalam kehidupan masyarakat modern.
+                        </p>
+                        <a href="#">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="berita">
+                    <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=700"
+                         alt="Berita">
+                    <div class="article-content">
+                        <span class="category">BERITA</span>
+                        <h3>Literasi Digital dan Tantangan Generasi Muda</h3>
+                        <p>
+                            Pentingnya membangun budaya literasi
+                            di tengah perkembangan teknologi.
+                        </p>
+                        <a href="#">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="sastra">
+                    <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=700"
+                         alt="Buku sastra">
+                    <div class="article-content">
+                        <span class="category">SASTRA</span>
+                        <h3>Puisi, Suara, dan Cerita Kehidupan</h3>
+                        <p>
+                            Sastra menjadi ruang untuk mengabadikan
+                            perasaan dan merekam kehidupan.
+                        </p>
+                        <a href="#">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="emptyMessage" class="empty-message" hidden>
+                Artikel tidak ditemukan.
+            </p>
+        </section>
+
+        <section class="quote-section" id="opini">
+            <p>“</p>
+            <h2>Menulis adalah cara lain untuk membuat gagasan tetap hidup.</h2>
+            <span>BULETIN DIGITAL · 2026</span>
+        </section>
+
+        <section class="about-section" id="tentang">
+            <div>
+                <span class="overline">TENTANG KAMI</span>
+                <h2>Ruang untuk Berpikir dan Berkarya.</h2>
+            </div>
+            <p>
+                Buletin Digital merupakan media publikasi yang
+                menghadirkan informasi, opini, dan karya sastra.
+                Kami percaya bhwa setiap gagasan memiliki ruang
+                untuk disampaikan dan setiap tulisan memiliki
+                makna untuk dibagikan.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <h2>BULETIN<span>.</span></h2>
+        <p>Ruang Informasi, Gagasan, dan Kreativitas.</p>
+        <div class="footer-line"></div>
+        <p class="copyright">© 2026 Buletin Digital. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
